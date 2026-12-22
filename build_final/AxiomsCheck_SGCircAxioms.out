@@ -1,0 +1,7 @@
+'SGCirc.delta_thm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SGCirc.delta_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SGCirc.pq_if' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SGCirc.thm53_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SGCirc.thm54_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SGCirc.after_thm54' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SGCirc.cor55' depends on axioms: [propext, Classical.choice, Quot.sound]

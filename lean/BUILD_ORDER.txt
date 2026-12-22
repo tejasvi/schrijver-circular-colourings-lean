@@ -1,0 +1,11 @@
+# Dependency order of the recorded build: one wave per line; every file imports only files of
+# earlier waves (and Mathlib).
+ 1: SGCrit/Spec.lean
+ 2: SGCrit/Basic.lean
+ 3: SGCirc/Spec.lean SGCirc/Data.lean
+ 4: SGCirc/Circ.lean
+ 5: SGCirc/Delta.lean SGCirc/PQ.lean SGCirc/Check.lean
+ 6: SGCirc/Colourings.lean
+ 7: SGCirc/Main.lean
+ 8: SGCirc.lean
+ 9: AxiomsCheck/SGCircAxioms.lean

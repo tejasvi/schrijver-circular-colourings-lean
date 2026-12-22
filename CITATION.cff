@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this formalization, please cite it as below."
+title: "SGCirc: a Lean 4 check of Section 5 of \"Circular chromatic numbers of some small iterated Mycielskians and Schrijver graphs\""
+version: "1"
+authors:
+  - family-names: "Tomar"
+    given-names: "Tejasvi Singh"
+date-released: "2026-12-22"
+license: "Apache-2.0"
+keywords:
+  - "Lean 4"
+  - "Mathlib"
+  - "formal verification"
+  - "Schrijver graphs"
+  - "circular chromatic number"
+  - "graph colouring"
+references:
+  - type: article
+    title: "Circular chromatic numbers of some small iterated Mycielskians and Schrijver graphs"
+    authors:
+      - family-names: "Tomar"
+        given-names: "Tejasvi Singh"
+    year: 2026
+    version: "2"
+    doi: "10.5281/zenodo.25509212"
